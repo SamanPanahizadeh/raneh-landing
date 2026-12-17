@@ -106,6 +106,7 @@ document.querySelectorAll('[data-open-modal]').forEach((btn) => {
     const target = document.getElementById(btn.dataset.openModal);
     if (!target) return;
     target.hidden = false;
+    document.body.style.overflow = 'hidden';
     if (target === triageModal && triageForm && triageSuccess) {
       triageForm.hidden = false;
       triageSuccess.hidden = true;
@@ -113,16 +114,21 @@ document.querySelectorAll('[data-open-modal]').forEach((btn) => {
   });
 });
 
+const closeModalBackdrop = (backdrop) => {
+  if (!backdrop) return;
+  backdrop.hidden = true;
+  document.body.style.overflow = '';
+};
+
 document.querySelectorAll('[data-close-modal], #modalClose').forEach((btn) => {
   btn.addEventListener('click', () => {
-    const backdrop = btn.closest('.modal-backdrop');
-    if (backdrop) backdrop.hidden = true;
+    closeModalBackdrop(btn.closest('.modal-backdrop'));
   });
 });
 
 document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
   backdrop.addEventListener('click', (e) => {
-    if (e.target === backdrop) backdrop.hidden = true;
+    if (e.target === backdrop) closeModalBackdrop(backdrop);
   });
 });
 

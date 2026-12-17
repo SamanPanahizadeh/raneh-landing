@@ -1232,7 +1232,8 @@ button {
   backdrop-filter: blur(4px);
   display: grid;
   place-items: center;
-  padding: 1.25rem;
+  padding: 1rem;
+  overflow-y: auto;
 }
 
 .modal-backdrop[hidden] {
@@ -1242,8 +1243,11 @@ button {
 .modal-dialog {
   background: var(--raneh-white);
   border-radius: var(--radius-lg);
-  padding: 2.2rem;
+  padding: 2rem;
   width: min(480px, 100%);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   position: relative;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
 }
