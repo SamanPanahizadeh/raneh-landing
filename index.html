@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مرکز رانه | کلینیک روان‌پزشکی و روان‌شناسی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header (Single-row sticky navigation — fixes wrapping & contrast) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="صفحه اصلی مرکز رانه">
+        <img src="assets/raneh-logo-white.png" alt="لوگوی مرکز رانه" class="brand-logo brand-logo-light" />
+        <img src="assets/raneh-logo.png" alt="لوگوی مرکز رانه" class="brand-logo brand-logo-dark" />
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="#about">درباره رانه</a>
+        <a href="#services">خدمات درمانی</a>
+        <a href="#why-raneh">چرا رانه؟</a>
+        <a href="#therapists">درمانگران</a>
+        <a href="#interdisciplinary">آموزش و بینارشته‌ای</a>
+        <a href="#contact">تماس با ما</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-pill btn-primary-sm" data-open-modal="triageModal">درخواست جلسه</button>
+        <button class="lang-toggle" type="button" title="English Version (Preview)">EN</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about">درباره رانه</a>
+      <a href="#services">خدمات درمانی</a>
+      <a href="#why-raneh">چرا رانه؟</a>
+      <a href="#therapists">درمانگران</a>
+      <a href="#interdisciplinary">آموزش و بینارشته‌ای</a>
+      <a href="#contact">تماس با ما</a>
+      <button class="btn btn-pill btn-primary" data-open-modal="triageModal">درخواست جلسه</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section (Soho Center atmospheric full-bleed + Raneh Foyer photo) -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image: url('assets/foyer.jpg');" role="img" aria-label="فضای ورودی مرکز رانه"></div>
+      <div class="hero-scrim"></div>
+
+      <div class="container hero-content">
+        <div class="hero-emblem">
+          <img src="assets/raneh-logo-white.png" alt="نشان مرکز رانه" />
+        </div>
+        <h1>برای فهم پیچیدگی تجربه‌ی انسانی،<br />یک نگاه کافی نیست.</h1>
+
+        <div class="hero-cta-group">
+          <button class="btn btn-pill btn-brass" data-open-modal="triageModal">درخواست جلسه</button>
+          <button class="btn btn-pill btn-ghost-white" data-open-modal="triageModal">راهنمایی برای انتخاب درمانگر</button>
+        </div>
+
+        <a href="tel:02188070371" class="hero-phone">
+          <span>تماس مستقیم با پذیرش:</span>
+          <strong dir="ltr">۰۲۱ - ۸۸۰۷۰۳۷۱</strong>
+        </a>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="اسکرول به پایین">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 2. About / Raneh at a Glance (Summit asymmetric 2-column split + Bookshelf photo) -->
+    <section class="section section-white" id="about">
+      <div class="container split-grid">
+        <div class="split-content">
+          <span class="eyebrow">رانه در یک نگاه</span>
+          <h2>درمان، پیش از هر چیز، شنیدنِ داستان منحصربه‌فرد شماست</h2>
+          <p>
+            مرکز رانه فضایی تخصصی برای ارائه‌ی خدمات جامع روان‌پزشکی و روان‌درمانی، آموزش حرفه‌ای و گفت‌وگوی علمی میان‌رشته‌ای است. ما نشانه‌ها را نه به‌عنوان برچسب‌هایی مجزا، بلکه در بستر زیست‌روان‌اجتماعی و فرهنگی هر انسان می‌فهمیم.
+          </p>
+          <p>
+            درمانگران ما با رویکردهای تحلیلی، پویشی، شناختی، زوج‌درمانی و روان‌پزشکی در گفت‌وگویی مستمر با یکدیگر کار می‌کنند تا مسیر درمان متناسب با نیاز واقعی شما شکل بگیرد.
+          </p>
+
+          <blockquote class="editorial-quote">
+            «هیچ نظریه‌ای مالک حقیقت کامل نیست. ما در برابر پیچیدگی تجربه‌ی انسانی، متعهد به یادگیری مداوم باقی می‌مانیم.»
+          </blockquote>
+
+          <div class="split-actions">
+            <a href="#why-raneh" class="btn btn-pill btn-slate">اصول فکری و حرفه‌ای ما</a>
+            <a href="#therapists" class="btn btn-pill btn-outline-slate">آشنایی با درمانگران</a>
+          </div>
+        </div>
+
+        <div class="split-media">
+          <div class="media-frame">
+            <img src="assets/bookshelf.jpg" alt="کتابخانه تخصصی روان‌پزشکی، روان‌درمانی و ادبیات در مرکز رانه" loading="lazy" />
+            <div class="media-badge">
+              <span>تهران · شهرک غرب</span>
+              <strong>فضایی آرام برای تأمل و درمان</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Clinical Services (Summit 5-card elevated grid + real Raneh space photography) -->
+    <section class="section section-mist" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>خدمات درمانی رانه</h2>
+          <div class="emblem-divider" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12.5" stroke="currentColor" stroke-width="1.2"/><path d="M9 18C9 13.5 11.5 10.5 14 8.5C16.5 10.5 19 13.5 19 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            <span></span>
+          </div>
+          <p class="section-lead">هر دپارتمان درمانی با تکیه بر سوپرویژن مستمر و همکاری میان روان‌پزشک و روان‌درمانگر فعالیت می‌کند.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-thumb">
+              <img src="assets/lounge.jpg" alt="اتاق روان‌درمانی فردی" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>روان‌درمانی فردی</h3>
+              <p>کاوش در الگوهای رابطه‌ای، تعارض‌های درونی و تجربه‌های زیسته‌ برای بزرگسالان با رویکردهای تحلیلی و پویشی.</p>
+              <button class="card-link" data-open-modal="triageModal">درخواست نوبت ←</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-thumb">
+              <img src="assets/window-vases.jpg" alt="زوج‌درمانی و خانواده" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>زوج‌درمانی</h3>
+              <p>فهم چرخه‌های تکرارشونده‌ی ارتباطی، بازسازی اعتماد و گفت‌وگوی امن در رابطه‌ی زوجین.</p>
+              <button class="card-link" data-open-modal="triageModal">درخواست نوبت ←</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-thumb">
+              <img src="assets/play-therapy.jpg" alt="اتاق بازی‌درمانی کودک و نوجوان" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>کودک و نوجوان</h3>
+              <p>بازی‌درمانی، ارزیابی رشدی و همراهی با والدین برای فهم دنیای هیجانی کودکان و نوجوانان.</p>
+              <button class="card-link" data-open-modal="triageModal">درخواست نوبت ←</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-thumb">
+              <img src="assets/teal-library.jpg" alt="گروه‌درمانی" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <h3>گروه‌درمانی</h3>
+              <p>تجربه‌ی رشد در آینه‌ی جمع؛ بازشناختن خود در ارتباط زنده و امن با دیگران.</p>
+              <button class="card-link" data-open-modal="triageModal">درخواست نوبت ←</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-thumb service-thumb-typographic">
+              <span>ارزیابی پزشکی و دارودرمانی</span>
+            </div>
+            <div class="service-body">
+              <h3>روان‌پزشکی</h3>
+              <p>ارزیابی دقیق پزشکی و دارودرمانی در هماهنگی کامل با فرآیند روان‌درمانی مراجع.</p>
+              <button class="card-link" data-open-modal="triageModal">درخواست نوبت ←</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why Raneh? (Balanced 2-column split on warm parchment, zero empty side) -->
+    <section class="why-section" id="why-raneh">
+      <div class="why-wash"></div>
+
+      <div class="container why-inner why-grid">
+        <div class="why-intro">
+          <span class="eyebrow">چرا رانه؟</span>
+          <h2>آنچه شیوه‌ی فکر کردن و کار کردن ما را شکل می‌دهد</h2>
+          <p>
+            رویکرد بالینی مرکز رانه بر پایه‌ی گفت‌وگوی مداوم، احترام به تاریخچه‌ی زیسته‌ی هر فرد و پرهیز از ساده‌سازی رنج انسانی شکل گرفته است.
+          </p>
+          <button class="btn btn-pill btn-outline-slate" data-open-modal="triageModal">درخواست گفت‌وگوی اولیه</button>
+        </div>
+
+        <div class="why-column">
+          <div class="accordion" id="whyAccordion">
+            <div class="accordion-item is-open">
+              <button class="accordion-trigger" type="button" aria-expanded="true">
+                <span>۱. انسان، پیش از تشخیص</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel">
+                <p>ما انسان را به یک برچسب تشخیصی تقلیل نمی‌دهیم. نشانه‌ها را در بستر تاریخچه‌ی زندگی، روابط، فرهنگ و معنای شخصی هر فرد می‌فهمیم.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۲. درمان متناسب با هر فرد</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>هیچ نسخه‌ی یکسانی برای همه وجود ندارد؛ مسیر و ریتم درمان با توجه به نیاز، آمادگی و ظرفیت هر مراجع طراحی می‌شود.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۳. رابطه، بخشی از درمان است</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>کیفیت رابطه‌ی درمانیِ امن، شفاف و اخلاق‌مدار، بستر اصلی هر تغییر پایدار روانی است.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۴. یک نگاه، تمام حقیقت نیست</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>همکاری روان‌پزشکان و روان‌درمانگران با رویکردهای گوناگون، امکان فهم چندلایه و جامع‌تری از رنج و رشد انسان را فراهم می‌کند.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۵. هیچ نظریه‌ای مالک حقیقت کامل نیست</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>نظریه‌ها ابزارهایی برای فهم عمیق‌ترند، نه قالب‌هایی بسته. ما به گفت‌وگو میان مکاتب مختلف باور داریم.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۶. درمان، همیشه به معنای تغییر سریع نیست</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>تغییر اصیل نیازمند زمان، صبوری و احترام به سرعت درونی هر فرد است؛ نه راه‌حل‌های سطحی و موقتی.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button" aria-expanded="false">
+                <span>۷. یادگیری، بخشی از مسئولیت حرفه‌ای ماست</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>تمامی درمانگران رانه در جلسات سوپرویژن، درمان شخصی و گروه‌های مطالعه‌ی مستمر مشارکت دارند.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Departments & Specialties Carousel (Soho Slate band + Summit horizontal carousel) -->
+    <section class="section section-slate" id="departments">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <h2>دپارتمان‌ها و حوزه‌های تخصصی</h2>
+          <div class="emblem-divider emblem-divider-light" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12.5" stroke="currentColor" stroke-width="1.2"/><path d="M9 18C9 13.5 11.5 10.5 14 8.5C16.5 10.5 19 13.5 19 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            <span></span>
+          </div>
+          <p class="section-lead">از درمان بالینی تا مطالعات بینارشته‌ای و سلامت روان سازمانی</p>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="deptTrack">
+            <article class="dept-card">
+              <div class="dept-art" style="background-image: url('assets/dept-lounge.jpg');"></div>
+              <div class="dept-body">
+                <h3>روان‌درمانی فردی</h3>
+                <p>اضطراب، افسردگی، سوگ، تروما و چالش‌های هویتی و رابطه‌ای با نگاه تحلیلی و پویشی.</p>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-art" style="background-image: url('assets/dept-window.jpg');"></div>
+              <div class="dept-body">
+                <h3>زوج و خانواده</h3>
+                <p>تعارض‌های زوجین، تصمیم‌گیری‌های مهم زندگی مشترک و بهبود پویایی خانواده.</p>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-art" style="background-image: url('assets/dept-play.jpg');"></div>
+              <div class="dept-body">
+                <h3>کودک و نوجوان</h3>
+                <p>بازی‌درمانی، چالش‌های رفتاری و هیجانی و مشاوره‌ی تخصصی والدین.</p>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-art" style="background-image: url('assets/dept-foyer.jpg');"></div>
+              <div class="dept-body">
+                <h3>روان‌پزشکی و پذیرش</h3>
+                <p>تشخیص دقیق، پیگیری دارویی مسئولانه و هماهنگی مستمر با تیم روان‌درمانی.</p>
+              </div>
+            </article>
+
+            <article class="dept-card">
+              <div class="dept-art" style="background-image: url('assets/dept-library.jpg');"></div>
+              <div class="dept-body">
+                <h3>گروه‌درمانی و مطالعات</h3>
+                <p>گروه‌های بین‌فردی و تحلیلی در کنار گفت‌وگوی علمی با فلسفه، ادبیات و هنر.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="deptPrev" aria-label="اسلاید قبلی">→</button>
+            <button class="carousel-btn" id="deptNext" aria-label="اسلاید بعدی">←</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Therapists Grid (High-contrast, clean modern cards) -->
+    <section class="section section-white" id="therapists">
+      <div class="container">
+        <div class="section-header">
+          <h2>درمانگران رانه</h2>
+          <div class="emblem-divider" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12.5" stroke="currentColor" stroke-width="1.2"/><path d="M9 18C9 13.5 11.5 10.5 14 8.5C16.5 10.5 19 13.5 19 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            <span></span>
+          </div>
+          <p class="section-lead">تیمی متعهد به اخلاق حرفه‌ای، درمان شخصی، سوپرویژن و یادگیری مداوم</p>
+        </div>
+
+        <div class="therapists-grid">
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/amin-solhi.webp" alt="دکتر امین صلحی" loading="lazy" />
+            </div>
+            <h3>دکتر امین صلحی</h3>
+            <p class="therapist-role">روان‌پزشک و روان‌درمانگر</p>
+          </article>
+
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/maede-niazifar.webp" alt="دکتر مائده نیازی‌فر" loading="lazy" />
+            </div>
+            <h3>دکتر مائده نیازی‌فر</h3>
+            <p class="therapist-role">روان‌پزشک و روان‌درمانگر</p>
+          </article>
+
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/mahin-golbandi.webp" alt="دکتر مهین گلبندی" loading="lazy" />
+            </div>
+            <h3>دکتر مهین گلبندی</h3>
+            <p class="therapist-role">دکتری تخصصی روان‌شناسی</p>
+          </article>
+
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/maryam-namegh.webp" alt="مریم نامغ" loading="lazy" />
+            </div>
+            <h3>مریم نامغ</h3>
+            <p class="therapist-role">روان‌درمانگر فردی و زوج</p>
+          </article>
+
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/mona-farjad.webp" alt="مونا فرجاد" loading="lazy" />
+            </div>
+            <h3>مونا فرجاد</h3>
+            <p class="therapist-role">روان‌درمانگر تحلیلی</p>
+          </article>
+
+          <article class="therapist-card">
+            <div class="therapist-photo">
+              <img src="assets/therapists/nabi-jalali.webp" alt="نبی جلالی" loading="lazy" />
+            </div>
+            <h3>نبی جلالی</h3>
+            <p class="therapist-role">روان‌درمانگر</p>
+          </article>
+        </div>
+
+        <div class="center-cta">
+          <button class="btn btn-pill btn-slate" data-open-modal="triageModal">مشاهده همه درمانگران و دریافت راهنمایی</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Training, Interdisciplinary & Raneh Perspective (Using Raneh's abstract artworks!) -->
+    <section class="section section-cream" id="interdisciplinary">
+      <div class="container">
+        <div class="section-header">
+          <h2>آموزش، فرهنگ و گفت‌وگوی بینارشته‌ای</h2>
+          <p class="section-lead">رانه فراتر از یک کلینیک؛ بستری برای پژوهش، آموزش بالینی و تلاقی روان‌شناسی با هنر و اندیشه</p>
+        </div>
+
+        <div class="editorial-grid">
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/art-1.jpg" alt="آموزش در رانه" loading="lazy" />
+            </div>
+            <div class="editorial-body">
+              <span class="tag">رویدادها و آموزش</span>
+              <h3>آموزش در رانه</h3>
+              <p>دوره‌های تخصصی، کارگاه‌ها، سمینارهای بالینی و گروه‌های مطالعه برای درمانگران و علاقه‌مندان.</p>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/art-2.jpg" alt="مطالعات بینارشته‌ای" loading="lazy" />
+            </div>
+            <div class="editorial-body">
+              <span class="tag">پژوهش و اندیشه</span>
+              <h3>مطالعات بینارشته‌ای</h3>
+              <p>گفت‌وگوی زنده میان روان‌شناسی و روان‌پزشکی با فلسفه، علوم اجتماعی، ادبیات و هنر.</p>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-img">
+              <img src="assets/art-3.jpg" alt="از نگاه رانه - مجله و رادیو" loading="lazy" />
+            </div>
+            <div class="editorial-body">
+              <span class="tag">مجله و رادیو رانه</span>
+              <h3>از نگاه رانه</h3>
+              <p>یادداشت‌ها، جستارها و گفت‌وگوهای صوتی درباره‌ی زیست معاصر، روان و فرهنگ.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Final Contained Rounded CTA Banner (Summit's "We can help you heal" + consolidated triage) -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-bg" style="background-image: url('assets/art-5.jpg');"></div>
+          <div class="cta-banner-scrim"></div>
+          <div class="cta-banner-content">
+            <span class="eyebrow eyebrow-light">همراهی در شروع مسیر</span>
+            <h2>نمی‌دانید از کجا شروع کنید؟</h2>
+            <p>
+              لازم نیست پیش از مراجعه بدانید کدام رویکرد یا کدام درمانگر برای شما مناسب‌تر است. در یک گفت‌وگوی کوتاه اولیه، به شما کمک می‌کنیم بهترین مسیر درمانی را انتخاب کنید.
+            </p>
+            <div class="cta-banner-actions">
+              <button class="btn btn-pill btn-brass" data-open-modal="triageModal">راهنمایی برای انتخاب درمانگر</button>
+              <button class="btn btn-pill btn-ghost-white" data-open-modal="triageModal">درخواست مشاوره سازمانی</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer (Clean 4-column slate-teal footer with localized Persian legal bar) -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand-light">
+          <img src="assets/raneh-logo-white.png" alt="لوگوی مرکز رانه" class="footer-logo" />
+        </div>
+        <p class="footer-motto">
+          «هیچ نظریه‌ای مالک حقیقت کامل نیست. ما در برابر پیچیدگی تجربه‌ی انسانی، متعهد به یادگیری مداوم باقی می‌مانیم.»
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>رانه و درمان</h4>
+        <ul>
+          <li><a href="#about">درباره رانه</a></li>
+          <li><a href="#services">خدمات درمانی</a></li>
+          <li><a href="#departments">دپارتمان‌ها</a></li>
+          <li><a href="#therapists">درمانگران</a></li>
+          <li><a href="#why-raneh">چرا رانه؟</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>آموزش و اندیشه</h4>
+        <ul>
+          <li><a href="#interdisciplinary">رویدادها و آموزش</a></li>
+          <li><a href="#interdisciplinary">مطالعات بینارشته‌ای</a></li>
+          <li><a href="#interdisciplinary">مجله رانه</a></li>
+          <li><a href="#interdisciplinary">رادیو رانه</a></li>
+          <li><a href="#contact">همکاری با رانه</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>ارتباط با رانه</h4>
+        <ul class="contact-list">
+          <li>تهران، شهرک غرب، زرافشان شمالی، کوچه یازدهم، پلاک ۱، طبقه ۱</li>
+          <li>تلفن مرکز: <a href="tel:02188070371" dir="ltr">۰۲۱ - ۸۸۰۷۰۳۷۱</a></li>
+          <li>واحد درمان: <a href="tel:09901101007" dir="ltr">۰۹۹۰۱۱۰۱۰۰۷</a></li>
+          <li>واحد آموزش: <a href="tel:09901101006" dir="ltr">۰۹۹۰۱۱۰۱۰۰۶</a></li>
+          <li>ایمیل: <a href="mailto:ranehcenter@gmail.com">ranehcenter@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© ۱۴۰۵ مرکز روان‌پزشکی و روان‌شناسی رانه — تمامی حقوق محفوظ است.</span>
+        <div class="footer-legal">
+          <a href="#privacy">حریم خصوصی</a>
+          <span>|</span>
+          <a href="#terms">شرایط استفاده</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Triage / Booking Modal -->
+  <div class="modal-backdrop" id="triageModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="بستن پنجره">×</button>
+      <span class="eyebrow">درخواست جلسه و راهنمایی</span>
+      <h3 id="modalTitle">مسیر مناسب خود را انتخاب کنید</h3>
+      <p class="modal-desc">فرم زیر یک پیش‌نمایش تعاملی از فرآیند نوبت‌دهی و راهنمایی انتخاب درمانگر است.</p>
+
+      <form class="triage-form" id="triageForm">
+        <label>
+          <span>نوع خدمت مورد نظر</span>
+          <select name="service">
+            <option>نمی‌دانم؛ به راهنمایی نیاز دارم</option>
+            <option>روان‌درمانی فردی</option>
+            <option>زوج‌درمانی</option>
+            <option>کودک و نوجوان</option>
+            <option>روان‌پزشکی</option>
+            <option>گروه‌درمانی</option>
+            <option>مشاوره سازمانی</option>
+          </select>
+        </label>
+
+        <label>
+          <span>نام و نام خانوادگی</span>
+          <input type="text" placeholder="مثلاً: سارا محمدی" required />
+        </label>
+
+        <label>
+          <span>شماره تماس</span>
+          <input type="tel" dir="ltr" placeholder="0912..." required />
+        </label>
+
+        <button type="submit" class="btn btn-pill btn-brass btn-full">ثبت درخواست راهنمایی</button>
+      </form>
+      <div class="triage-success" id="triageSuccess" hidden>
+        <strong>درخواست شما با موفقیت ثبت شد (پیش‌نمایش).</strong>
+        <p>تیم پذیرش مرکز رانه در کوتاه‌ترین زمان برای هماهنگی جلسه اولیه با شما تماس می‌گیرد.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
