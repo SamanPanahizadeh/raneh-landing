@@ -50,9 +50,15 @@
   </header>
 
   <main>
-    <!-- 1. Hero Section (Soho Center atmospheric full-bleed + Raneh Foyer photo) -->
+    <!-- 1. Hero Section (5-photo 3s crossfade album + Soho Center style) -->
     <section class="hero" id="hero">
-      <div class="hero-bg" style="background-image: url('assets/foyer.jpg');" role="img" aria-label="فضای ورودی مرکز رانه"></div>
+      <div class="hero-slides" id="heroSlides" aria-hidden="true">
+        <div class="hero-slide is-active" style="background-image: url('assets/hero-1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero-2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero-3.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero-4.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero-5.jpg');"></div>
+      </div>
       <div class="hero-scrim"></div>
 
       <div class="container hero-content">
@@ -72,9 +78,13 @@
         </a>
       </div>
 
-      <a href="#about" class="scroll-cue" aria-label="اسکرول به پایین">
-        <span></span>
-      </a>
+      <div class="hero-dots" id="heroDots" aria-label="اسلایدر تصاویر هیرو">
+        <button class="hero-dot is-active" data-slide="0" aria-label="تصویر ۱"></button>
+        <button class="hero-dot" data-slide="1" aria-label="تصویر ۲"></button>
+        <button class="hero-dot" data-slide="2" aria-label="تصویر ۳"></button>
+        <button class="hero-dot" data-slide="3" aria-label="تصویر ۴"></button>
+        <button class="hero-dot" data-slide="4" aria-label="تصویر ۵"></button>
+      </div>
     </section>
 
     <!-- 2. About / Raneh at a Glance (Summit asymmetric 2-column split + Bookshelf photo) -->
@@ -128,7 +138,7 @@
         <div class="services-grid">
           <article class="service-card">
             <div class="service-thumb">
-              <img src="assets/lounge.jpg" alt="اتاق روان‌درمانی فردی" loading="lazy" />
+              <img src="assets/service-individual.jpg" alt="روان‌درمانی فردی" loading="lazy" />
             </div>
             <div class="service-body">
               <h3>روان‌درمانی فردی</h3>
@@ -150,7 +160,7 @@
 
           <article class="service-card">
             <div class="service-thumb">
-              <img src="assets/play-therapy.jpg" alt="اتاق بازی‌درمانی کودک و نوجوان" loading="lazy" />
+              <img src="assets/service-child.jpg" alt="اتاق بازی‌درمانی کودک و نوجوان" loading="lazy" />
             </div>
             <div class="service-body">
               <h3>کودک و نوجوان</h3>
@@ -161,7 +171,7 @@
 
           <article class="service-card">
             <div class="service-thumb">
-              <img src="assets/teal-library.jpg" alt="گروه‌درمانی" loading="lazy" />
+              <img src="assets/service-group.jpg" alt="گروه‌درمانی" loading="lazy" />
             </div>
             <div class="service-body">
               <h3>گروه‌درمانی</h3>
@@ -171,8 +181,8 @@
           </article>
 
           <article class="service-card">
-            <div class="service-thumb service-thumb-typographic">
-              <span>ارزیابی پزشکی و دارودرمانی</span>
+            <div class="service-thumb">
+              <img src="assets/service-psychiatry.jpg" alt="روان‌پزشکی" loading="lazy" />
             </div>
             <div class="service-body">
               <h3>روان‌پزشکی</h3>
@@ -322,9 +332,9 @@
             </article>
 
             <article class="dept-card">
-              <div class="dept-art" style="background-image: url('assets/dept-library.jpg');"></div>
+              <div class="dept-art" style="background-image: url('assets/dept-group.jpg');"></div>
               <div class="dept-body">
-                <h3>گروه‌درمانی و مطالعات</h3>
+                <h3>گروه‌کاوی و مطالعات</h3>
                 <p>گروه‌های بین‌فردی و تحلیلی در کنار گفت‌وگوی علمی با فلسفه، ادبیات و هنر.</p>
               </div>
             </article>
@@ -365,7 +375,7 @@
               <img src="assets/therapists/maede-niazifar.webp" alt="دکتر مائده نیازی‌فر" loading="lazy" />
             </div>
             <h3>دکتر مائده نیازی‌فر</h3>
-            <p class="therapist-role">روان‌پزشک و روان‌درمانگر</p>
+            <p class="therapist-role">دکتری تخصصی روانشناسی بالینی و روان درمانگری تحلیلی</p>
           </article>
 
           <article class="therapist-card">
@@ -465,8 +475,8 @@
               لازم نیست پیش از مراجعه بدانید کدام رویکرد یا کدام درمانگر برای شما مناسب‌تر است. در یک گفت‌وگوی کوتاه اولیه، به شما کمک می‌کنیم بهترین مسیر درمانی را انتخاب کنید.
             </p>
             <div class="cta-banner-actions">
-              <button class="btn btn-pill btn-brass" data-open-modal="triageModal">راهنمایی برای انتخاب درمانگر</button>
-              <button class="btn btn-pill btn-ghost-white" data-open-modal="triageModal">درخواست مشاوره سازمانی</button>
+              <button class="btn btn-pill btn-ghost-white" data-open-modal="triageModal">راهنمایی برای انتخاب درمانگر</button>
+              <button class="btn btn-pill btn-brass" data-open-modal="triageModal">درخواست مشاوره سازمانی</button>
             </div>
           </div>
         </div>

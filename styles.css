@@ -170,14 +170,13 @@ button {
 
 .lang-toggle {
   background: transparent;
-  border: 1px solid currentColor;
+  border: 0;
   color: inherit;
-  border-radius: var(--radius-pill);
-  padding: 0.35rem 0.75rem;
-  font-size: 0.78rem;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.82rem;
   font-weight: 600;
   opacity: 0.85;
-  transition: opacity var(--transition), background-color var(--transition);
+  transition: opacity var(--transition);
 }
 
 .lang-toggle:hover {
@@ -215,14 +214,15 @@ button {
   display: none;
 }
 
-/* ---------------- Buttons ---------------- */
+/* ---------------- Buttons (Sharp rectangle, Navy + White border, invert on hover) ---------------- */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1.5px solid transparent;
+  border: 1.5px solid var(--raneh-white);
+  border-radius: 0;
   font-weight: 600;
-  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+  transition: transform var(--transition), background-color var(--transition), color var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
 
 .btn:hover {
@@ -230,62 +230,54 @@ button {
 }
 
 .btn-pill {
-  border-radius: var(--radius-pill);
-  padding: 0.75rem 1.65rem;
+  border-radius: 0;
+  padding: 0.78rem 1.7rem;
   font-size: 0.92rem;
 }
 
 .btn-primary-sm {
-  background: var(--raneh-brass);
+  background: var(--raneh-slate);
   color: var(--raneh-white);
-  padding: 0.45rem 1.15rem;
+  border: 1.5px solid var(--raneh-white);
+  box-shadow: 0 0 0 1px var(--raneh-slate);
+  padding: 0.45rem 1.2rem;
   font-size: 0.84rem;
 }
 
 .btn-primary-sm:hover {
-  background: var(--raneh-brass-hover);
-}
-
-.btn-brass {
-  background: linear-gradient(135deg, #BC89B8 0%, #9A6796 100%);
-  color: var(--raneh-white);
-  box-shadow: 0 8px 20px rgba(176, 123, 172, 0.34);
-}
-
-.btn-brass:hover {
-  filter: brightness(1.05);
-}
-
-.btn-slate {
-  background: var(--raneh-slate);
-  color: var(--raneh-white);
-}
-
-.btn-slate:hover {
-  background: var(--raneh-slate-dark);
-}
-
-.btn-outline-slate {
-  background: transparent;
-  border-color: var(--raneh-slate);
+  background: var(--raneh-white);
   color: var(--raneh-slate);
+  border-color: var(--raneh-slate);
 }
 
-.btn-outline-slate:hover {
+.btn-brass,
+.btn-slate,
+.btn-outline-slate {
   background: var(--raneh-slate);
   color: var(--raneh-white);
+  border: 1.5px solid var(--raneh-white);
+  box-shadow: 0 0 0 1px var(--raneh-slate);
+}
+
+.btn-brass:hover,
+.btn-slate:hover,
+.btn-outline-slate:hover {
+  background: var(--raneh-white);
+  color: var(--raneh-slate);
+  border-color: var(--raneh-slate);
 }
 
 .btn-ghost-white {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.75);
-  color: var(--raneh-white);
-  backdrop-filter: blur(4px);
+  background: var(--raneh-white);
+  color: var(--raneh-slate);
+  border: 1.5px solid var(--raneh-slate);
+  box-shadow: 0 0 0 1px var(--raneh-white);
 }
 
 .btn-ghost-white:hover {
-  background: var(--raneh-white);
-  color: var(--raneh-slate-dark);
+  background: var(--raneh-slate);
+  color: var(--raneh-white);
+  border-color: var(--raneh-white);
 }
 
 .btn-full {
@@ -305,12 +297,49 @@ button {
   padding: 7rem 0 4.5rem;
 }
 
-.hero-bg {
+.hero-slides {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-slide {
   position: absolute;
   inset: 0;
   background-size: cover;
   background-position: center;
   transform: scale(1.03);
+  opacity: 0;
+  transition: opacity 1.1s ease-in-out;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero-dot {
+  width: 28px;
+  height: 3px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.35);
+  transition: background-color 0.3s ease, width 0.3s ease;
+}
+
+.hero-dot.is-active {
+  width: 42px;
+  background: rgba(255, 255, 255, 0.95);
 }
 
 .hero-scrim {

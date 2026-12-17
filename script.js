@@ -1,3 +1,25 @@
+// Hero 5-photo album slideshow (3 seconds per slide)
+const heroSlides = document.querySelectorAll('#heroSlides .hero-slide');
+const heroDots = document.querySelectorAll('#heroDots .hero-dot');
+if (heroSlides.length > 1) {
+  let currentSlide = 0;
+  const goToSlide = (idx) => {
+    heroSlides[currentSlide].classList.remove('is-active');
+    heroDots[currentSlide]?.classList.remove('is-active');
+    currentSlide = (idx + heroSlides.length) % heroSlides.length;
+    heroSlides[currentSlide].classList.add('is-active');
+    heroDots[currentSlide]?.classList.add('is-active');
+  };
+  let heroTimer = setInterval(() => goToSlide(currentSlide + 1), 3000);
+  heroDots.forEach((dot) => {
+    dot.addEventListener('click', () => {
+      clearInterval(heroTimer);
+      goToSlide(Number(dot.dataset.slide));
+      heroTimer = setInterval(() => goToSlide(currentSlide + 1), 3000);
+    });
+  });
+}
+
 // Sticky header scroll transition
 const siteHeader = document.getElementById('siteHeader');
 const onScroll = () => {
