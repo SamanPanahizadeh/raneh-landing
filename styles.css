@@ -214,15 +214,18 @@ button {
   display: none;
 }
 
-/* ---------------- Buttons (Sharp rectangle, Navy + White border, invert on hover) ---------------- */
+/* ---------------- Buttons (Delicate glassy sharp-edged rectangles) ---------------- */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1.5px solid var(--raneh-white);
+  border: 1px solid rgba(255, 255, 255, 0.55);
   border-radius: 0;
-  font-weight: 600;
-  transition: transform var(--transition), background-color var(--transition), color var(--transition), border-color var(--transition), box-shadow var(--transition);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform var(--transition), background-color var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .btn:hover {
@@ -231,53 +234,55 @@ button {
 
 .btn-pill {
   border-radius: 0;
-  padding: 0.78rem 1.7rem;
-  font-size: 0.92rem;
+  padding: 0.62rem 1.4rem;
+  font-size: 0.86rem;
 }
 
 .btn-primary-sm {
-  background: var(--raneh-slate);
+  background: rgba(36, 72, 94, 0.62);
   color: var(--raneh-white);
-  border: 1.5px solid var(--raneh-white);
-  box-shadow: 0 0 0 1px var(--raneh-slate);
-  padding: 0.45rem 1.2rem;
-  font-size: 0.84rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  padding: 0.36rem 1rem;
+  font-size: 0.8rem;
+}
+
+.site-header.is-scrolled .btn-primary-sm {
+  background: rgba(36, 72, 94, 0.82);
+  border-color: rgba(36, 72, 94, 0.45);
 }
 
 .btn-primary-sm:hover {
-  background: var(--raneh-white);
+  background: rgba(255, 255, 255, 0.88);
   color: var(--raneh-slate);
-  border-color: var(--raneh-slate);
+  border-color: rgba(36, 72, 94, 0.65);
 }
 
 .btn-brass,
 .btn-slate,
 .btn-outline-slate {
-  background: var(--raneh-slate);
+  background: rgba(36, 72, 94, 0.62);
   color: var(--raneh-white);
-  border: 1.5px solid var(--raneh-white);
-  box-shadow: 0 0 0 1px var(--raneh-slate);
+  border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 .btn-brass:hover,
 .btn-slate:hover,
 .btn-outline-slate:hover {
-  background: var(--raneh-white);
+  background: rgba(255, 255, 255, 0.88);
   color: var(--raneh-slate);
-  border-color: var(--raneh-slate);
+  border-color: rgba(36, 72, 94, 0.65);
 }
 
 .btn-ghost-white {
-  background: var(--raneh-white);
+  background: rgba(255, 255, 255, 0.72);
   color: var(--raneh-slate);
-  border: 1.5px solid var(--raneh-slate);
-  box-shadow: 0 0 0 1px var(--raneh-white);
+  border: 1px solid rgba(36, 72, 94, 0.55);
 }
 
 .btn-ghost-white:hover {
-  background: var(--raneh-slate);
+  background: rgba(36, 72, 94, 0.78);
   color: var(--raneh-white);
-  border-color: var(--raneh-white);
+  border-color: rgba(255, 255, 255, 0.75);
 }
 
 .btn-full {
@@ -432,6 +437,157 @@ button {
 @keyframes scrollBob {
   0%, 100% { transform: translateY(0); opacity: 0.9; }
   50% { transform: translateY(7px); opacity: 0.3; }
+}
+
+/* ---------------- IGA Partnership Banner ---------------- */
+.iga-section {
+  background: linear-gradient(135deg, #F8F6FB 0%, #EEEAF5 100%);
+  border-top: 1px solid rgba(84, 46, 131, 0.12);
+  border-bottom: 1px solid rgba(84, 46, 131, 0.12);
+  padding: 3.25rem 0;
+}
+
+.iga-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 2.75rem;
+}
+
+.iga-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #542E83;
+  margin-bottom: 0.5rem;
+}
+
+.iga-content h2 {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.3rem, 2.1vw, 1.75rem);
+  line-height: 1.5;
+  color: var(--raneh-ink);
+}
+
+.iga-content p {
+  margin: 0 0 1.4rem;
+  color: var(--raneh-body);
+  font-size: 0.94rem;
+}
+
+.iga-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.iga-note {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #542E83;
+}
+
+.iga-lockup-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(84, 46, 131, 0.16);
+  padding: 1.85rem 1.6rem;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(84, 46, 131, 0.08);
+}
+
+.iga-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+  margin-bottom: 1.15rem;
+}
+
+.iga-logo-img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+}
+
+.raneh-partner-logo {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+}
+
+.iga-divider {
+  width: 1px;
+  height: 46px;
+  background: rgba(84, 46, 131, 0.22);
+}
+
+.iga-years {
+  border-top: 1px solid rgba(84, 46, 131, 0.14);
+  padding-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.iga-years span {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #542E83;
+  letter-spacing: 0.06em;
+}
+
+.iga-years small {
+  font-size: 0.8rem;
+  color: var(--raneh-muted);
+}
+
+.modal-dialog-wide {
+  width: min(620px, 100%);
+}
+
+.iga-modal-list {
+  background: #F6F3FA;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.2rem;
+  border-right: 3px solid #542E83;
+}
+
+.iga-modal-list h4 {
+  margin: 0 0 0.55rem;
+  font-size: 0.92rem;
+  color: #542E83;
+}
+
+.iga-modal-list ul {
+  margin: 0;
+  padding-right: 1.15rem;
+  font-size: 0.86rem;
+  color: var(--raneh-body);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.iga-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  text-align: center;
+  border-top: 1px solid var(--raneh-border);
+  padding-top: 1rem;
+}
+
+.iga-timeline strong {
+  display: block;
+  color: #542E83;
+  font-size: 1rem;
+}
+
+.iga-timeline span {
+  font-size: 0.78rem;
+  color: var(--raneh-muted);
 }
 
 /* ---------------- Sections ---------------- */
@@ -1167,6 +1323,7 @@ button {
 }
 
 @media (max-width: 860px) {
+  .iga-grid,
   .split-grid,
   .why-grid,
   .editorial-grid,

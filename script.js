@@ -95,32 +95,36 @@ if (chatClose && floatingChat) {
   });
 }
 
-// Triage / Booking Modal
+// Modals (Triage + IGA info)
 const triageModal = document.getElementById('triageModal');
 const modalClose = document.getElementById('modalClose');
 const triageForm = document.getElementById('triageForm');
 const triageSuccess = document.getElementById('triageSuccess');
 
-document.querySelectorAll('[data-open-modal="triageModal"]').forEach((btn) => {
+document.querySelectorAll('[data-open-modal]').forEach((btn) => {
   btn.addEventListener('click', () => {
-    if (triageModal) {
-      triageModal.hidden = false;
+    const target = document.getElementById(btn.dataset.openModal);
+    if (!target) return;
+    target.hidden = false;
+    if (target === triageModal && triageForm && triageSuccess) {
       triageForm.hidden = false;
       triageSuccess.hidden = true;
     }
   });
 });
 
-if (modalClose && triageModal) {
-  modalClose.addEventListener('click', () => {
-    triageModal.hidden = true;
+document.querySelectorAll('[data-close-modal], #modalClose').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const backdrop = btn.closest('.modal-backdrop');
+    if (backdrop) backdrop.hidden = true;
   });
-  triageModal.addEventListener('click', (e) => {
-    if (e.target === triageModal) {
-      triageModal.hidden = true;
-    }
+});
+
+document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) backdrop.hidden = true;
   });
-}
+});
 
 if (triageForm) {
   triageForm.addEventListener('submit', (e) => {
