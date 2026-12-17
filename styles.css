@@ -10,8 +10,8 @@
   --raneh-mist: #F6F8FA;
   --raneh-white: #FFFFFF;
   --raneh-border: #DCE2E8;
-  --raneh-brass: #B68B4C;
-  --raneh-brass-hover: #9F763B;
+  --raneh-brass: #B07BAC;
+  --raneh-brass-hover: #966292;
   --raneh-coral: #C96A5B;
 
   --radius-sm: 10px;
@@ -247,9 +247,9 @@ button {
 }
 
 .btn-brass {
-  background: linear-gradient(135deg, #C49756 0%, #A97D3F 100%);
+  background: linear-gradient(135deg, #BC89B8 0%, #9A6796 100%);
   color: var(--raneh-white);
-  box-shadow: 0 8px 20px rgba(169, 125, 63, 0.28);
+  box-shadow: 0 8px 20px rgba(176, 123, 172, 0.34);
 }
 
 .btn-brass:hover {
